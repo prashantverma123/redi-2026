@@ -60,5 +60,6 @@ del num_dict[1]
 print(num_dict)
 num_dict.pop(2)
 print(num_dict)
+print(num_dict.get(2))
 
 
